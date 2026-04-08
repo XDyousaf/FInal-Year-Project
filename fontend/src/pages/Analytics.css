@@ -1,0 +1,244 @@
+
+.analytics-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.analytics-kpi {
+  padding: 0.9rem;
+}
+
+.analytics-tabs {
+  display: flex;
+  gap: 0.35rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 0;
+}
+
+.analytics-tab {
+  padding: 0.55rem 1rem;
+  border: none;
+  background: transparent;
+  color: var(--muted-foreground);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  border-radius: 6px 6px 0 0;
+}
+
+.analytics-tab:hover {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+.analytics-tab.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+  font-weight: 600;
+}
+
+.analytics-content {
+}
+
+.analytics-highlight {
+  padding: 0.85rem;
+  background: var(--background);
+  border-radius: 8px;
+}
+
+.analytics-highlight-val {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--foreground);
+}
+
+.analytics-highlight-sub {
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+  margin-top: 0.15rem;
+}
+
+.analytics-day-grid {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.4rem;
+  height: 140px;
+}
+
+.analytics-day-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.analytics-day-name {
+  font-size: 0.7rem;
+  color: var(--muted-foreground);
+  font-weight: 600;
+}
+
+.analytics-day-bar {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column-reverse;
+  border-radius: 4px;
+  overflow: hidden;
+  min-height: 20px;
+}
+
+.analytics-day-total {
+  font-size: 0.65rem;
+  color: var(--muted-foreground);
+}
+
+.analytics-header-icon {
+  width: 22px;
+  height: 22px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+.analytics-kpi-value {
+  font-size: 1.25rem;
+}
+
+.analytics-highlight--mt {
+  margin-top: 1rem;
+}
+
+.analytics-two-col-mt {
+  margin-top: 1.25rem;
+}
+
+.analytics-bar-fill {
+  width: var(--bar-width, 0);
+  background: var(--bar-bg, var(--primary));
+}
+
+.analytics-severity-row {
+  margin-bottom: 1rem;
+}
+
+.analytics-severity-row-inner {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.25rem;
+}
+
+.analytics-severity-label {
+  font-size: 0.85rem;
+}
+
+.analytics-severity-value {
+  font-weight: 700;
+  color: var(--sev-color, #6b7280);
+}
+
+.analytics-progress-fill {
+  width: var(--pct, 0);
+  background: var(--fill-color, #6b7280);
+}
+
+.analytics-day-segment {
+  height: var(--seg-height, 0);
+  background: var(--seg-bg, #6b7280);
+  min-height: 2px;
+}
+
+.analytics-age-row {
+  margin-bottom: 0.85rem;
+}
+
+.analytics-age-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.analytics-age-bar-row {
+  display: flex;
+  height: 14px;
+  border-radius: 4px;
+  overflow: hidden;
+  gap: 1px;
+}
+
+.analytics-age-segment {
+  width: var(--seg-width, 0);
+  background: var(--seg-bg, #e5e7eb);
+}
+
+.analytics-legend {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.analytics-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.analytics-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--legend-color);
+}
+
+.analytics-legend-label {
+  font-size: 0.72rem;
+}
+
+.analytics-stats-grid-mb {
+  margin-bottom: 1.25rem;
+}
+
+@media (max-width: 1280px) {
+  .analytics-kpi-strip {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .analytics-kpi-strip {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .analytics-kpi-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .analytics-day-grid {
+    height: 120px;
+    gap: 0.25rem;
+  }
+
+  .analytics-day-name {
+    font-size: 0.65rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .analytics-kpi-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .analytics-header-icon {
+    width: 18px;
+    height: 18px;
+  }
+}

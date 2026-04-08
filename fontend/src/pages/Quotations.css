@@ -1,0 +1,30 @@
+
+.quotations-grid {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.quotations-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 1024px) {
+  .quotations-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .quotations-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quotations-how-box {
+    max-width: 100%;
+    font-size: 0.8125rem;
+  }
+}

@@ -1,0 +1,24 @@
+
+.action-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.action-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem;
+  margin-right: 0.2rem;
+  min-width: 32px;
+  min-height: 32px;
+}
+
+.action-icon-btn--danger {
+  color: var(--danger, #dc2626);
+}
+
+.action-icon-btn--primary {
+  color: var(--primary);
+}

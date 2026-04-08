@@ -1,0 +1,89 @@
+
+
+.finance-breadcrumb {
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.finance-breadcrumb-link {
+  color: var(--muted-foreground);
+  text-decoration: none;
+}
+
+.finance-breadcrumb-sep {
+  color: var(--muted-foreground);
+  margin: 0 0.35rem;
+}
+
+.finance-breadcrumb-current {
+  color: var(--foreground);
+  font-weight: 500;
+}
+
+.finance-quick-links .btn {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+}
+
+.payment-type-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.payment-type-badge .badge-label {
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.payment-type-badge .badge-type {
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+.payment-type-badge.income {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.payment-type-badge.expense {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.payment-type-badge.commission {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.finance-register-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.finance-register-title-extra {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--muted-foreground);
+  margin-left: 0.5rem;
+}
+
+.finance-toolbar {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.finance-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
